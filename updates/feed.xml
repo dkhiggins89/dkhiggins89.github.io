@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>YTHQ Studios app updates</title>
+<subtitle>What's new in each YTHQ Studios app for Android</subtitle>
+<link href="https://ythqstudios.com/updates/"/>
+<link rel="self" href="https://ythqstudios.com/updates/feed.xml"/>
+<id>https://ythqstudios.com/updates/</id>
+<updated>2026-11-29T12:00:00Z</updated>
+<author><name>YTHQ Studios</name><email>support@ythqstudios.com</email></author>
+<icon>https://ythqstudios.com/brand/icon-512.png</icon>
+<entry>
+<title>Airplane Cabin Sounds 1.3</title>
+<link href="https://ythqstudios.com/updates/#nightflight-1.3"/>
+<id>tag:ythqstudios.com,2026-11-29:nightflight-1.3</id>
+<updated>2026-11-29T12:00:00Z</updated>
+<content type="html">&lt;p&gt;No more ads. If you bought ad removal before, it now includes Night Flight Pro.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A new look: a porthole player, sleep timer chips and flight cards.&lt;/li&gt;&lt;li&gt;New seats: Over the wing and Front cabin (free), Rear cabin and First class (Pro).&lt;/li&gt;&lt;li&gt;Full-night flight (Pro): cruises all night and lands at your wake alarm.&lt;/li&gt;&lt;li&gt;A Quick Settings tile.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+<entry>
+<title>Youth Football Coach &amp; Team 3.0</title>
+<link href="https://ythqstudios.com/updates/#yfa-3.0"/>
+<id>tag:ythqstudios.com,2026-11-28:yfa-3.0</id>
+<updated>2026-11-28T12:00:00Z</updated>
+<content type="html">&lt;p&gt;Youth Football Attendance is now Youth Football Coach &amp;amp; Team. The register works as before.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Match day: pick the line-up from the register, run the match clock, see everyone&amp;#x27;s minutes live and share a minutes report with parents.&lt;/li&gt;&lt;li&gt;No more ads.&lt;/li&gt;&lt;li&gt;Coach Pro: a fair rotation plan, a season report with PDF, the match timer in the notification bar and no monthly match limit.&lt;/li&gt;&lt;li&gt;Already removed ads? Your purchase now unlocks Coach Pro.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+<entry>
+<title>SpoolNest 2.0</title>
+<link href="https://ythqstudios.com/updates/#spoolnest-2.0"/>
+<id>tag:ythqstudios.com,2026-11-23:spoolnest-2.0</id>
+<updated>2026-11-23T12:00:00Z</updated>
+<content type="html">&lt;p&gt;A new design, with a stock overview and running-low and drying reminders. Your existing spools carry over.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Log a print straight from a G-code or 3MF file (Pro).&lt;/li&gt;&lt;li&gt;QR labels for your spools: scan one to open that spool (Pro).&lt;/li&gt;&lt;li&gt;A home-screen widget showing your lowest spools (Pro).&lt;/li&gt;&lt;li&gt;A drying log, with drying advice for each material.&lt;/li&gt;&lt;li&gt;Several printers, each with its own power use (Pro).&lt;/li&gt;&lt;li&gt;A reorder list and stock forecast on the Stats tab.&lt;/li&gt;&lt;li&gt;Backups now include settings.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+<entry>
+<title>DoughBench 1.5</title>
+<link href="https://ythqstudios.com/updates/#doughbench-1.5"/>
+<id>tag:ythqstudios.com,2026-11-23:doughbench-1.5</id>
+<updated>2026-11-23T12:00:00Z</updated>
+<content type="html">&lt;ul&gt;&lt;li&gt;Pizza styles: one tap sets up Neapolitan, New York, Roman, Detroit, al taglio or tavern-style dough.&lt;/li&gt;&lt;li&gt;Ball weight from pizza size: enter the diameter or pan size and choose thin, classic or thick.&lt;/li&gt;&lt;li&gt;Poolish and biga: split your recipe into the night-before preferment and the final dough.&lt;/li&gt;&lt;li&gt;Preferments are saved with your recipe and shown in the prep plan.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+<entry>
+<title>BrewTrail 1.5</title>
+<link href="https://ythqstudios.com/updates/#brewtrail-1.5"/>
+<id>tag:ythqstudios.com,2026-11-23:brewtrail-1.5</id>
+<updated>2026-11-23T12:00:00Z</updated>
+<content type="html">&lt;ul&gt;&lt;li&gt;Brew guides for espresso, pour-over, AeroPress, French press, moka pot and cold brew, with a one-tap timer.&lt;/li&gt;&lt;li&gt;Moka pot and cold brew added as brew methods.&lt;/li&gt;&lt;li&gt;A new Stats tab: brews by method, average rating and brews this week.&lt;/li&gt;&lt;li&gt;Best recipe for each coffee: your top-rated settings, ready to brew again.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+<entry>
+<title>CrochetTally 0.3.2</title>
+<link href="https://ythqstudios.com/updates/#crochettally-0.3.2"/>
+<id>tag:ythqstudios.com,2026-11-23:crochettally-0.3.2</id>
+<updated>2026-11-23T12:00:00Z</updated>
+<content type="html">&lt;ul&gt;&lt;li&gt;Count hands-free: volume up adds a row, volume down takes one away (switch it off in Settings).&lt;/li&gt;&lt;li&gt;Hook size chart: metric, US and UK sizes side by side in the stitch reference.&lt;/li&gt;&lt;li&gt;Your pace: rows per hour, time per row, and roughly how long until you reach your row goal.&lt;/li&gt;&lt;li&gt;Your crochet stats in Settings: projects finished, rows counted and total crochet time.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+<entry>
+<title>Moonlatch 1.2</title>
+<link href="https://ythqstudios.com/updates/#moonlatch-1.2"/>
+<id>tag:ythqstudios.com,2026-11-20:moonlatch-1.2</id>
+<updated>2026-11-20T12:00:00Z</updated>
+<content type="html">&lt;p&gt;New: Moonlatch Plus, with a 7-day free trial.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Plus unlocks 3 extra dream journeys, 4 visions (Star Tunnel, Mandala, Portal and Fireflies) and 4 soundscape presets, with no ads.&lt;/li&gt;&lt;li&gt;Morning dream log: a gentle reminder each morning to write your dream down before it fades. Set the time in Settings.&lt;/li&gt;&lt;li&gt;If you already pay to remove ads, you keep everything in Plus at no extra cost.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+<entry>
+<title>Seam Notebook 0.4</title>
+<link href="https://ythqstudios.com/updates/#seamnotebook-0.4"/>
+<id>tag:ythqstudios.com,2026-11-20:seamnotebook-0.4</id>
+<updated>2026-11-20T12:00:00Z</updated>
+<content type="html">&lt;ul&gt;&lt;li&gt;Project nudges: if a project with a next step goes untouched for a week, Seam Notebook sends you a gentle reminder.&lt;/li&gt;&lt;li&gt;Seam Notebook Pro is a one-off purchase that removes ads and unlocks unlimited patterns and fabrics. The free version keeps up to 5 patterns and 10 fabrics.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+<entry>
+<title>PlotPickings 1.1</title>
+<link href="https://ythqstudios.com/updates/#plotpickings-1.1"/>
+<id>tag:ythqstudios.com,2026-11-20:plotpickings-1.1</id>
+<updated>2026-11-20T12:00:00Z</updated>
+<content type="html">&lt;ul&gt;&lt;li&gt;Share your season: send your total harvest, top crops and estimated value to friends and family.&lt;/li&gt;&lt;li&gt;Harvest nudges (June to October): a Saturday-morning reminder to log your pickings if a crop is growing and you haven&amp;#x27;t logged anything that week. You can switch them off under More.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+</feed>
