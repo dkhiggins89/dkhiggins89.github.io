@@ -5,9 +5,30 @@
 <link href="https://ythqstudios.com/updates/"/>
 <link rel="self" href="https://ythqstudios.com/updates/feed.xml"/>
 <id>https://ythqstudios.com/updates/</id>
-<updated>2026-12-01T12:00:00Z</updated>
+<updated>2026-12-09T12:00:00Z</updated>
 <author><name>YTHQ Studios</name><email>support@ythqstudios.com</email></author>
 <icon>https://ythqstudios.com/brand/icon-512.png</icon>
+<entry>
+<title>Youth Football Coach &amp; Team 3.0.3</title>
+<link href="https://ythqstudios.com/updates/#yfa-3.0.3"/>
+<id>tag:ythqstudios.com,2026-12-09:yfa-3.0.3</id>
+<updated>2026-12-09T12:00:00Z</updated>
+<content type="html">&lt;ul&gt;&lt;li&gt;New season card: share every player&amp;#x27;s minutes for the season as one image, first names only by default.&lt;/li&gt;&lt;li&gt;You can now send the app to another coach from the Match tab or Settings.&lt;/li&gt;&lt;li&gt;TalkBack reads the match clock, minutes and next change more clearly.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+<entry>
+<title>Night Flight is live on YouTube, 24/7</title>
+<link href="https://ythqstudios.com/updates/#nightflight-live-stream"/>
+<id>tag:ythqstudios.com,2026-12-09:nightflight-live-stream</id>
+<updated>2026-12-09T12:00:00Z</updated>
+<content type="html">&lt;p&gt;The free Night Flight cabin now plays around the clock as a live stream on our YouTube channel.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The sound is made in real time by the app&amp;#x27;s own sound engine, so it never loops and never ends.&lt;/li&gt;&lt;li&gt;No bells or announcements: just the steady cabin hum, under a night window.&lt;/li&gt;&lt;li&gt;Open it at youtube.com/@AirplaneCabinSoundsSleep/live, or from the Night Flight page.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
+<entry>
+<title>Night Flight on YouTube in 11 languages</title>
+<link href="https://ythqstudios.com/updates/#nightflight-youtube-languages"/>
+<id>tag:ythqstudios.com,2026-12-04:nightflight-youtube-languages</id>
+<updated>2026-12-04T12:00:00Z</updated>
+<content type="html">&lt;p&gt;Every public video on our sleep channel now has its title and description in 11 languages as well as English.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Spanish, Portuguese (Brazil), Hindi, Indonesian, Japanese, German, French, Korean, Turkish, Arabic and Italian.&lt;/li&gt;&lt;li&gt;YouTube shows them in your language automatically: 7 long flights and 7 Shorts on 9 December 2026.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>Airplane Cabin Sounds 1.5</title>
 <link href="https://ythqstudios.com/updates/#nightflight-1.5"/>
